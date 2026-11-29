@@ -57,5 +57,4 @@ goes in. Every word a mail prints is a prop; the catalog data is invented, and
 
 A release raises `version` in `package.json`, commits, pushes, and tags `v<version>` to match once
 the push has landed (`git push origin main && git tag v<version> && git push origin v<version>`):
-pushed together, a rejected `main` still publishes the tag. Consumers then raise the tag in their
-dependency line.
+pushed together, a rejected `main` still publishes the tag. After the tag, run `bun run raise-all`: it raises every consumer checkout on the machine, and an agent opens only a consumer it reports red. A change of devDependencies alone ships nothing and is no release.
