@@ -15,8 +15,8 @@ so `install` takes the lock before `node_modules` exists.
 | `install`       | the two hooks above, `session-start` and `.mcp.json`'s chrome-devtools server   | `bun install --frozen-lockfile` under `check-lock`, never waiting behind a gate or a build, only behind another install; a skip or a failure is named on stderr                                                                        |
 | `session-start` | the SessionStart hook in `.claude/settings.json`                                | fetches `origin main` within 20 s; fast-forwards a checked-out `main` to `origin/main` where it can, a cloud session switching to `main` first; says when `origin/main` stays ahead, including after a failed checkout; then `install` |
 
-`check:staged` runs `check-staged` from `@hackersandwizards/scaffolding`: `gitleaks` on the index,
+`check:staged` runs `check-staged` from `@hackersandwizards/scaffolding`: `betterleaks` on the index,
 `check-coupling` and `check-confidential`, `check-licenses` where `bun.lock` or `package.json` is
 staged, `admin-check` where an item is staged, then `prettier --check`, `eslint` and `stylelint` on
-the staged files. A missing `bun`, `gitleaks`, `prettier` or `eslint` fails the commit closed:
-`brew install gitleaks`, `bun install`.
+the staged files. A missing `bun`, `betterleaks`, `prettier` or `eslint` fails the commit closed:
+`brew install betterleaks`, `bun install`.

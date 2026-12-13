@@ -46,8 +46,8 @@ field.
 
 ## Work on the package
 
-Requirements: Bun 1.4 or newer, which the gate's `admin-check` declares, and `gitleaks`
-(`brew install gitleaks`) for the commit hook. The headless test starts Chrome for Testing, and its
+Requirements: Bun 1.4 or newer, which the gate's `admin-check` declares, and `betterleaks`
+(`brew install betterleaks`) for the commit hook. The headless test starts Chrome for Testing, and its
 first run installs it into `~/.cache/puppeteer`.
 
 - `git clone https://github.com/hackersandwizards/mail.git`, `cd mail`, then `bun install`, which also points
