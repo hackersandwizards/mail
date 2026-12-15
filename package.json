@@ -43,7 +43,7 @@
     "@hackersandwizards/brand": "git+https://github.com/hackersandwizards/brand.git#v2.33.1",
     "@hackersandwizards/scaffolding": "git+https://github.com/hackersandwizards/scaffolding.git#v5.57.1",
     "@types/bun": "1.4.5",
-    "@types/react": "19.3.3",
+    "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
     "@typescript/native": "npm:typescript@7.0.2",
     "astro": "7.5.1",
