@@ -1,6 +1,6 @@
 {
   "name": "@hackersandwizards/mail",
-  "version": "2.1.8",
+  "version": "2.1.9",
   "private": true,
   "description": "The hackers&wizards mail engine: React Email components on the brand tokens, a render command writing the HTML and plain-text parts of a mail from a data file.",
   "license": "SEE LICENSE IN LICENSE",
@@ -81,7 +81,9 @@
     ]
   },
   "overrides": {
-    "minimatch": "11.0.10",
-    "qs": "6.17.1"
+    "css-what": "8.1.0",
+    "katex": "0.19.1",
+    "minimatch": "11.0.18",
+    "qs": "6.17.2"
   }
 }

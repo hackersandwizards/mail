@@ -22,7 +22,6 @@ function runFrameCheck({ home, story }: { home?: string; story?: true }) {
   }
   return spawnSync("bun", ["scripts/check-frames.ts"], {
     cwd: fixture.path,
-    env: { ...process.env, TMPDIR: fixture.path },
     encoding: "utf-8",
     timeout: 30_000,
   });
