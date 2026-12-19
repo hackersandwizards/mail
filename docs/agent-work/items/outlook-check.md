@@ -5,7 +5,7 @@ priority: 3
 order: 1395
 owner: Benedikt
 area: software-engineering
-evidence: not established
+evidence: "Read 19.12.2026: tested is only what code and the catalog show; mail 048b1f7 (21.11.) checks the Brief's indexed entries and the Outlook signature colours in code. Not tested in any real client: Outlook.com dark mode, classic Outlook's column width and its dark mode."
 ---
 
 # Check the Brief in Outlook.com dark mode and classic Outlook
