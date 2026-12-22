@@ -1,4 +1,4 @@
-import card from "@hackersandwizards/brand/logos/icon-maskable-512.png";
+import cardUrl from "@hackersandwizards/brand/logos/icon-maskable-512.png?url";
 import { Image } from "../../../components/Image";
 import { meta, part, views } from "../frame";
 import data from "../../mails/brief-bild.json";
@@ -9,7 +9,7 @@ if (!picture) {
 }
 const { alt, width, height } = picture;
 const image = { alt, width, height };
-const loaded = views(await part(<Image src={card.src} {...image} />));
+const loaded = views(await part(<Image src={cardUrl} {...image} />));
 // A source that does not load stands in for an image the client blocks.
 const blocked = views(
   await part(<Image src="blocked.png" href="https://example.com/" {...image} />),

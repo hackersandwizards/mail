@@ -46,7 +46,7 @@
     "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
     "@typescript/native": "npm:typescript@7.1.2",
-    "astro": "7.5.2",
+    "astro": "7.5.3",
     "astrobook": "0.13.3",
     "eslint": "10.17.0",
     "eslint-plugin-astro": "3.2.3",
